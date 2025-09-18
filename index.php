@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
     <head>
-        <title>alexis</title>
+        <title>titulo</title>
         <!-- Required meta tags -->
         <meta charset="utf-8" />
         <meta
@@ -22,7 +22,18 @@
         <header>
             <!-- place navbar here -->
         </header>
-        <main><h1>******bienvenido a la pagina de alexis*****</h1></main>
+        <main>
+            <h1>******bienvenido a la pagina de alexis*****</h1>
+            <div class="card">
+                <img class="card-img-top" src="holder.js/100x180/" alt="Title" />
+                <div class="cardd-body"> 
+                    <h4 class="card-title">APLICACIONES WEB</h4>
+                    <P class="card-text">GRADO Y GRUPO 4 "B"</P>
+                    <P class="card-text">AUTOR: KEVIN ALEXIS CERRATO MAZARIEGOS</P>
+
+                </div>
+            </div>
+    </main>
         <footer>
             <!-- place footer here -->
         </footer>
